@@ -1,5 +1,6 @@
 # DHT-22-Weather-Station
-
+[Wokwi simulation](https://wokwi.com/projects/482675083924062209)
+![Weather station](
 ## Project Description
  This project uses an **Arduino Uno**, to which a **DHT 22** sensor is connected, measuring the temperature and humidity of it's surroundings, in Celsius, respectively percentages.
  The data received by the sensor will be displayed on an **I2C LCD** Display.
